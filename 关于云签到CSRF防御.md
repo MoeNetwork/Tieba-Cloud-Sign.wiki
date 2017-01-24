@@ -1,7 +1,10 @@
 #关于云签到CSRF防御
-云签到通过检测 HTTP Referre 来避免您的站点遭到CSRF(跨站请求伪造)攻击    
+云签到通过检测 HTTP Referer 来避免您的站点遭到CSRF(跨站请求伪造)攻击    
 如果您确实要关闭CSRF防御，可以在 **config.php** 中设置```ANTI_CSRF```为```false```    
-即设置 _define('ANTI_CSRF', false);_    
+即设置 
+```php
+define('ANTI_CSRF', false);
+```
 **注意：**只有云签到 V4.77 或以上版本才能关闭CSRF防御
 #何为CSRF？
 跨站请求伪造（英语：Cross-site request forgery），也被称为 one-click attack 或者 session riding，通常缩写为 CSRF 或者 XSRF， 是一种挟制用户在当前已登录的Web应用程序上执行非本意的操作的攻击方法。跟跨网站脚本（XSS）相比，XSS 利用的是用户对指定网站的信任，CSRF 利用的是网站对用户网页浏览器的信任。       
