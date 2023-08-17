@@ -5,3 +5,4 @@
 
 * https://qiandao.info/index.php?mod=login
 * https://tieba2.areuok.cc/index.php?mod=login
+* http://www.qiandao.love/index.php?mod=login
